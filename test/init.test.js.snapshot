@@ -131,7 +131,7 @@ exports[`write \".github/workflows/npm-audit-fix.yml\" 1`] = `
 `;
 
 exports[`write \".github/workflows/npm-diff.yml\" 1`] = `
-"name: npm diff\\n\\non:\\n  pull_request_target:\\n    types: [opened]\\n\\njobs:\\n  npm-diff:\\n    if: \${{ startsWith(github.head_ref, 'dependabot/npm_and_yarn/') }}\\n    runs-on: ubuntu-latest\\n    permissions:\\n      contents: read\\n      pull-requests: write\\n    steps:\\n      - uses: ybiquitous/npm-diff-action@557115f4fa45f871da20c66d77be11812d7d06fa # v1.7.3\\n"
+"name: npm diff\\n\\non:\\n  pull_request_target:\\n    types: [opened]\\n\\njobs:\\n  npm-diff:\\n    if: \${{ startsWith(github.head_ref, 'dependabot/npm_and_yarn/') }}\\n    runs-on: ubuntu-latest\\n    permissions:\\n      contents: read\\n      pull-requests: write\\n    steps:\\n      - uses: ybiquitous/npm-diff-action@4a38c423f6e58f5e556f2a1df30ce6f61b6fdd96 # v1.8.0\\n"
 `;
 
 exports[`write \".github/workflows/release.yml\" 1`] = `
