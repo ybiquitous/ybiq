@@ -2,6 +2,14 @@
 
 <!-- lint disable no-duplicate-headings -->
 
+## [22.3.1](https://github.com/ybiquitous/ybiq/compare/v22.3.0...v22.3.1) (2026-12-01)
+
+### Bug Fixes
+
+- **deps:** bump the ybiquitous-actions group with 5 updates ([#2202](https://github.com/ybiquitous/ybiq/issues/2202)) ([a0a6812](https://github.com/ybiquitous/ybiq/commit/a0a6812b9157727bd87d648f7093f273531d51ec))
+- **deps:** bump ybiquitous/npm-audit-fix-action from 9.1.2 to 9.1.3 ([#2190](https://github.com/ybiquitous/ybiq/issues/2190)) ([6aff4d6](https://github.com/ybiquitous/ybiq/commit/6aff4d6a278bf34cbca3649ade6bb63e104ec4b2))
+- **deps:** bump ybiquitous/npm-diff-action from 1.7.3 to 1.8.0 ([#2203](https://github.com/ybiquitous/ybiq/issues/2203)) ([49c3575](https://github.com/ybiquitous/ybiq/commit/49c35754116b68aa6c7ce415032f0c89960704b1))
+
 ## [22.3.0](https://github.com/ybiquitous/ybiq/compare/v22.2.0...v22.3.0) (2026-10-01)
 
 ### Features
