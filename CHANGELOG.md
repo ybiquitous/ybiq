@@ -2,6 +2,25 @@
 
 <!-- lint disable no-duplicate-headings -->
 
+## [22.3.1](https://github.com/ybiquitous/ybiq/compare/v22.3.0...v22.3.1) (2026-12-01)
+
+### Features
+
+- **deps:** bump conventional-changelog-conventionalcommits from 10.4.0 to 10.4.1 in the conventional-changelog group across 1 directory ([#2192](https://github.com/ybiquitous/ybiq/issues/2192)) ([a92ddc5](https://github.com/ybiquitous/ybiq/commit/a92ddc5c215be5be17db008b546364996b89dcba))
+- **deps:** bump prettier from 3.9.9 to 3.9.10 ([#2193](https://github.com/ybiquitous/ybiq/issues/2193)) ([0ab2130](https://github.com/ybiquitous/ybiq/commit/0ab21304bcee11f562b323663243176484e05426))
+- **deps:** bump the commitlint group with 2 updates ([#2191](https://github.com/ybiquitous/ybiq/issues/2191)) ([b5b725d](https://github.com/ybiquitous/ybiq/commit/b5b725de94b7264220161ab1aa639e9fecd1a93b))
+
+### Bug Fixes
+
+- **deps-dev:** bump the eslint-dev group across 1 directory with 2 updates ([#2205](https://github.com/ybiquitous/ybiq/issues/2205)) ([d62cd8c](https://github.com/ybiquitous/ybiq/commit/d62cd8c3ba9a07916cae77a8f1939f3eeca4d99d))
+- **deps:** bump cross-spawn from 7.0.6 to 7.1.2 ([#2209](https://github.com/ybiquitous/ybiq/issues/2209)) ([8bd7074](https://github.com/ybiquitous/ybiq/commit/8bd707430546b0f9e1deaf506bdc95046cfa9b9a))
+- **deps:** bump eslint from 10.15.0 to 10.16.0 in the eslint group ([#2204](https://github.com/ybiquitous/ybiq/issues/2204)) ([27b6d25](https://github.com/ybiquitous/ybiq/commit/27b6d25ebe38cf4693c8e4cd87918e6db12751b2))
+- **deps:** bump lint-staged from 17.6.1 to 17.6.2 ([#2208](https://github.com/ybiquitous/ybiq/issues/2208)) ([9b80a8b](https://github.com/ybiquitous/ybiq/commit/9b80a8bb26c59cbbd2213d463cac6886567233d7))
+- **deps:** bump prettier from 3.9.10 to 3.10.1 ([#2207](https://github.com/ybiquitous/ybiq/issues/2207)) ([acbdc5f](https://github.com/ybiquitous/ybiq/commit/acbdc5fe8e775e6bcad75bfdad559759aeb396ee))
+- **deps:** bump the ybiquitous-actions group with 5 updates ([#2202](https://github.com/ybiquitous/ybiq/issues/2202)) ([a0a6812](https://github.com/ybiquitous/ybiq/commit/a0a6812b9157727bd87d648f7093f273531d51ec))
+- **deps:** bump ybiquitous/npm-audit-fix-action from 9.1.2 to 9.1.3 ([#2190](https://github.com/ybiquitous/ybiq/issues/2190)) ([6aff4d6](https://github.com/ybiquitous/ybiq/commit/6aff4d6a278bf34cbca3649ade6bb63e104ec4b2))
+- **deps:** bump ybiquitous/npm-diff-action from 1.7.3 to 1.8.0 ([#2203](https://github.com/ybiquitous/ybiq/issues/2203)) ([49c3575](https://github.com/ybiquitous/ybiq/commit/49c35754116b68aa6c7ce415032f0c89960704b1))
+
 ## [22.3.0](https://github.com/ybiquitous/ybiq/compare/v22.2.0...v22.3.0) (2026-10-01)
 
 ### Features
